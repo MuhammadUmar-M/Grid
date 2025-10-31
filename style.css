@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    font-size: 62.5%;
+}
+body {
+    background-color: #000000;
+}
+.red {
+    background-color: rgb(218, 58, 47);
+}
+.orange {
+    background-color: #e76012;
+}
+.green {
+    background-color: #00d084;
+}
+.lgreen {
+    background-color: #7bdcb5;
+}
+.yellow {
+    background-color: #fc8f00;
+}
+.container {
+    background-color: white;
+    height: 800px;
+    width: 1400px;
+    margin: 100px 250px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px 10px;
+}
+.A-children {
+    background-color: rgb(26, 25, 25);
+    padding: 10px;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(3, 1fr);
+}
+.A-gchild {
+    display: grid;
+}
+.B-children {
+ background-color: rgb(26, 25, 25);
+    padding: 10px;
+    display: grid;
+grid-template-columns: repeat(3, 1fr);
+grid-template-rows: repeat(4, 1fr);
+    gap: 10px;
+}
+.B-gchild {
+    display: grid;
+}
+.C-children {
+    background-color: rgb(26, 25, 25);
+    padding: 10px;
+    display: grid;
+grid-template-columns: repeat(3, 1fr);
+grid-template-rows: repeat( 4, 1fr);
+    gap: 10px;
+}
+.C-gchild {
+    display: grid;
+}
+.D-children {
+    background-color: rgb(26, 25, 25);
+    padding: 10px;
+    display: grid;
+grid-template-columns: repeat(4, 1fr);
+grid-template-rows: repeat(4, 1fr);
+    gap: 10px;
+}
+.D-gchild {
+    display: grid;
+}
+.E-children {
+    background-color: rgb(26, 25, 25);
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+}
+.E-gchild {
+    display: grid;
+}
+.F-children {
+    background-color: rgb(26, 25, 25);
+    padding: 10px;
+    display: grid;
+grid-template-columns: repeat(4, 1fr);
+grid-template-rows: repeat(5, 1fr);
+    gap: 10px;
+}
+.F-gchild {
+    display: grid;
+}
+.G-children {
+    background-color: rgb(26, 25, 25);
+    padding: 10px;
+    display: grid;
+grid-template-columns: repeat(4, 1fr);
+grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+}
+.G-gchild {
+    display: grid;
+}
+.grand-child {
+    display: grid;
+    margin: 5px;
+}
+.H-children {
+    background-color: rgb(26, 25, 25);
+    padding: 10px;
+    display: grid;
+grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+.H-gchild {
+    display: grid;
+}
+.I-children {
+    background-color: rgb(26, 25, 25);
+    padding: 10px;
+    display: grid;
+grid-template-columns: repeat(3, 1fr);
+grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+}
+.I-gchild {
+    display: grid;
+}
+
+
+
+
